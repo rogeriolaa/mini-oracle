@@ -1,0 +1,19 @@
+{
+  "name": "mini-oracle",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Property-based testing, model-based sequences and a mutation score in one dependency-free file.",
+  "scripts": {
+    "demo": "node src/demo.ts",
+    "test": "node --test tests/oracle.test.ts",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.8.0"
+  },
+  "engines": {
+    "node": ">=22.18"
+  }
+}
